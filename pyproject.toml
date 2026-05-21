@@ -1,9 +1,9 @@
 [project]
-name = "ai-novacal"
+name = "calculator_project"
 version = "0.1.0"
-description = "Add your description here"
+description = "Small project"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "pipwin>=0.5.2",
+    " none ",
 ]
